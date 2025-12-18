@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Money Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Money Management System</h1>
+    </header>
+    <section id="app">
+        <div id="accounts">
+            <h2>Accounts</h2>
+            <form id="account-form">
+                <input type="text" id="account-name" placeholder="Account Name">
+                <input type="number" id="account-balance" placeholder="Initial Balance">
+                <button type="submit">Add Account</button>
+            </form>
+            <ul id="account-list"></ul>
+        </div>
+
+        <div id="transactions">
+            <h2>Transactions</h2>
+            <form id="transaction-form">
+                <input type="number" id="transaction-account-id" placeholder="Account ID">
+                <input type="number" id="transaction-amount" placeholder="Amount">
+                <input type="text" id="transaction-description" placeholder="Description">
+                <button type="submit">Add Transaction</button>
+            </form>
+            <ul id="transaction-list"></ul>
+        </div>
+    </section>
+    <script src="app.js"></script>
+</body>
+</html>
